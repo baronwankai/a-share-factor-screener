@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-01 08:48:56",
+ "updated_at": "2026-12-02 08:51:23",
  "benchmark": "中证500(000905)",
- "total_settled": 600,
- "win": 328,
- "loss": 272,
+ "total_settled": 620,
+ "win": 330,
+ "loss": 290,
  "flat": 0,
- "win_rate": 54.7,
- "avg_excess_pct": 0.14,
+ "win_rate": 53.2,
+ "avg_excess_pct": 0.11,
  "best3": [
   {
    "date": "2026-10-28",
@@ -23,10 +23,10 @@
    "result": "跑赢"
   },
   {
-   "date": "2026-10-29",
-   "code": "600018",
-   "name": "上港集团",
-   "excess_pct": 8.75,
+   "date": "2026-12-01",
+   "code": "000544",
+   "name": "中原环保",
+   "excess_pct": 8.84,
    "result": "跑赢"
   }
  ],
