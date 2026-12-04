@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03 08:57:40",
+ "updated_at": "2026-12-04 08:55:12",
  "benchmark": "中证500(000905)",
- "total_settled": 640,
- "win": 334,
- "loss": 306,
+ "total_settled": 660,
+ "win": 352,
+ "loss": 308,
  "flat": 0,
- "win_rate": 52.2,
- "avg_excess_pct": 0.08,
+ "win_rate": 53.3,
+ "avg_excess_pct": 0.16,
  "best3": [
   {
    "date": "2026-10-28",

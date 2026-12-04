@@ -68,6 +68,7 @@ day, the matching human-readable report, and the cumulative scorecard.
 | 2026-12-01 | ✅ Ran normally. Universe 3,237 rankable. Benchmark close 6496.36 (-1.16%). Settled the 2026-11-30 picks: 20 wins / 0 losses, average excess +1.53% — the bank-heavy basket held up far better than the index on a down day. Top 20 for 2026-12-01 recorded. Scorecard: 600 settled, win rate 54.7%, average excess +0.14%. |
 | 2026-12-02 | ✅ Ran normally. Universe 3,237 rankable. Benchmark close 6572.84 (+1.18%). Settled the 2026-12-01 picks: 2 wins / 18 losses, average excess -1.05% — the bank-heavy basket lagged badly on a day the index rallied 1.18%. Top 20 for 2026-12-02 recorded. Scorecard: 620 settled, win rate 53.2%, average excess +0.11%. |
 | 2026-12-03 | ✅ Ran normally. Universe 3,024 rankable. Benchmark close 6594.31 (+0.33%). Settled the 2026-12-02 picks: 4 wins / 16 losses, average excess -0.58% — the bank-heavy basket lagged on a mildly up day. Top 20 for 2026-12-03 recorded. Scorecard: 640 settled, win rate 52.2%, average excess +0.08%. |
+| 2026-12-04 | ✅ Ran normally. Universe 3,158 rankable. Benchmark close 6415.04 (-2.72%). Settled the 2026-12-03 picks: 18 wins / 2 losses, average excess +2.58% — the bank-heavy basket held up far better than the index on a down day. Top 20 for 2026-12-04 recorded. Scorecard: 660 settled, win rate 53.3%, average excess +0.16%. |
 
 - One day proves nothing; the scorecard only becomes interesting after
   dozens of settled days. The maintainer's prior is that the factor mix
