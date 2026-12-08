@@ -70,6 +70,7 @@ day, the matching human-readable report, and the cumulative scorecard.
 | 2026-12-03 | ✅ Ran normally. Universe 3,024 rankable. Benchmark close 6594.31 (+0.33%). Settled the 2026-12-02 picks: 4 wins / 16 losses, average excess -0.58% — the bank-heavy basket lagged on a mildly up day. Top 20 for 2026-12-03 recorded. Scorecard: 640 settled, win rate 52.2%, average excess +0.08%. |
 | 2026-12-04 | ✅ Ran normally. Universe 3,158 rankable. Benchmark close 6415.04 (-2.72%). Settled the 2026-12-03 picks: 18 wins / 2 losses, average excess +2.58% — the bank-heavy basket held up far better than the index on a down day. Top 20 for 2026-12-04 recorded. Scorecard: 660 settled, win rate 53.3%, average excess +0.16%. |
 | 2026-12-07 | ❌ Data source unavailable. `daily_picks.py` hung while fetching market data (no output for 12+ minutes, terminated manually); no picks file, report, or settlement produced. Scorecard unchanged: 660 settled, win rate 53.3%, average excess +0.16%. The 16:44 scheduled run the same day had already reported the data source missing. |
+| 2026-12-08 | ✅ Ran normally. Universe 2,992 rankable. Benchmark close 6523.39 (+2.65%). Settled the 2026-12-04 picks: 1 win / 17 losses (2 no data), average excess -1.1% — the bank-heavy basket lagged badly on a day the index rose 1.69% over the holding window. Top 20 for 2026-12-08 recorded. Scorecard: 678 settled, win rate 52.1%, average excess +0.13%. |
 
 - One day proves nothing; the scorecard only becomes interesting after
   dozens of settled days. The maintainer's prior is that the factor mix
