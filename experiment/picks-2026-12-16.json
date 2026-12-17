@@ -15,7 +15,15 @@
    "pb": 0.88,
    "roe": 17.19,
    "div": 5.37,
-   "mom60": 1.36
+   "mom60": 1.36,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 9.69,
+    "ret_pct": 0.1,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.5,
+    "result": "跑赢"
+   }
   },
   {
    "code": "002948",
@@ -26,7 +34,15 @@
    "pb": 0.88,
    "roe": 8.49,
    "div": 3.16,
-   "mom60": 9.4
+   "mom60": 9.4,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 6.7,
+    "ret_pct": -0.74,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.35,
+    "result": "跑输"
+   }
   },
   {
    "code": "601838",
@@ -37,7 +53,15 @@
    "pb": 0.94,
    "roe": 7.49,
    "div": 4.85,
-   "mom60": 6.19
+   "mom60": 6.19,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 20.72,
+    "ret_pct": -0.19,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.2,
+    "result": "跑赢"
+   }
   },
   {
    "code": "601717",
@@ -48,7 +72,15 @@
    "pb": 1.16,
    "roe": 7.02,
    "div": 7.0,
-   "mom60": 22.34
+   "mom60": 22.34,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 15.79,
+    "ret_pct": -6.4,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -6.01,
+    "result": "跑输"
+   }
   },
   {
    "code": "601169",
@@ -59,7 +91,15 @@
    "pb": 0.44,
    "roe": 5.3,
    "div": 5.44,
-   "mom60": 7.6
+   "mom60": 7.6,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 6.09,
+    "ret_pct": 0.0,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.39,
+    "result": "跑赢"
+   }
   },
   {
    "code": "601668",
@@ -70,7 +110,15 @@
    "pb": 0.4,
    "roe": 4.61,
    "div": 5.76,
-   "mom60": 11.66
+   "mom60": 11.66,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 4.75,
+    "ret_pct": -0.84,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.44,
+    "result": "跑输"
+   }
   },
   {
    "code": "601601",
@@ -81,7 +129,15 @@
    "pb": 0.92,
    "roe": 9.7,
    "div": 3.71,
-   "mom60": -2.76
+   "mom60": -2.76,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 31.5,
+    "ret_pct": 0.57,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.97,
+    "result": "跑赢"
+   }
   },
   {
    "code": "600919",
@@ -92,7 +148,15 @@
    "pb": 0.88,
    "roe": 7.86,
    "div": 2.05,
-   "mom60": 9.64
+   "mom60": 9.64,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 13.5,
+    "ret_pct": -0.3,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.1,
+    "result": "跑赢"
+   }
   },
   {
    "code": "601577",
@@ -103,7 +167,15 @@
    "pb": 0.53,
    "roe": 6.17,
    "div": 2.46,
-   "mom60": 5.37
+   "mom60": 5.37,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 10.13,
+    "ret_pct": -0.78,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.39,
+    "result": "跑输"
+   }
   },
   {
    "code": "601318",
@@ -114,7 +186,15 @@
    "pb": 0.93,
    "roe": 9.0,
    "div": 3.24,
-   "mom60": -0.89
+   "mom60": -0.89,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 53.46,
+    "ret_pct": 0.07,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.47,
+    "result": "跑赢"
+   }
   },
   {
    "code": "002958",
@@ -125,7 +205,15 @@
    "pb": 0.41,
    "roe": 5.36,
    "div": 4.17,
-   "mom60": 0.0
+   "mom60": 0.0,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 2.96,
+    "ret_pct": -0.67,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.28,
+    "result": "跑输"
+   }
   },
   {
    "code": "601825",
@@ -136,7 +224,15 @@
    "pb": 0.7,
    "roe": 5.38,
    "div": 2.4,
-   "mom60": 13.55
+   "mom60": 13.55,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 9.8,
+    "ret_pct": 0.82,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 1.22,
+    "result": "跑赢"
+   }
   },
   {
    "code": "603323",
@@ -147,7 +243,15 @@
    "pb": 0.49,
    "roe": 6.23,
    "div": 2.5,
-   "mom60": 1.59
+   "mom60": 1.59,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 4.44,
+    "ret_pct": -0.67,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.28,
+    "result": "跑输"
+   }
   },
   {
    "code": "601528",
@@ -158,7 +262,15 @@
    "pb": 0.51,
    "roe": 4.46,
    "div": 4.01,
-   "mom60": 8.1
+   "mom60": 8.1,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 5.4,
+    "ret_pct": -1.28,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.88,
+    "result": "跑输"
+   }
   },
   {
    "code": "601009",
@@ -169,7 +281,15 @@
    "pb": 0.82,
    "roe": 7.25,
    "div": 1.88,
-   "mom60": 9.3
+   "mom60": 9.3,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 12.99,
+    "ret_pct": 0.46,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.86,
+    "result": "跑赢"
+   }
   },
   {
    "code": "600020",
@@ -180,7 +300,15 @@
    "pb": 0.74,
    "roe": 5.4,
    "div": 3.19,
-   "mom60": 4.94
+   "mom60": 4.94,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 4.01,
+    "ret_pct": -0.74,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.35,
+    "result": "跑输"
+   }
   },
   {
    "code": "000001",
@@ -191,7 +319,15 @@
    "pb": 0.48,
    "roe": 5.22,
    "div": 3.19,
-   "mom60": 2.42
+   "mom60": 2.42,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 11.78,
+    "ret_pct": -0.59,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -0.2,
+    "result": "跑输"
+   }
   },
   {
    "code": "600018",
@@ -202,7 +338,15 @@
    "pb": 0.92,
    "roe": 5.87,
    "div": 2.76,
-   "mom60": 8.86
+   "mom60": 8.86,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 5.89,
+    "ret_pct": -0.17,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 0.23,
+    "result": "跑赢"
+   }
   },
   {
    "code": "600000",
@@ -213,7 +357,15 @@
    "pb": 0.46,
    "roe": 3.96,
    "div": 4.51,
-   "mom60": 13.29
+   "mom60": 13.29,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 10.51,
+    "ret_pct": 1.06,
+    "bench_ret_pct": -0.39,
+    "excess_pct": 1.45,
+    "result": "跑赢"
+   }
   },
   {
    "code": "002142",
@@ -224,8 +376,30 @@
    "pb": 0.95,
    "roe": 7.12,
    "div": 2.77,
-   "mom60": 1.78
+   "mom60": 1.78,
+   "settle": {
+    "settle_date": "2026-12-17",
+    "close": 34.58,
+    "ret_pct": -2.26,
+    "bench_ret_pct": -0.39,
+    "excess_pct": -1.87,
+    "result": "跑输"
+   }
   }
  ],
- "settled": false
+ "settled": true,
+ "settled_on": "2026-12-17",
+ "settlement": {
+  "bench_close_then": 6562.12,
+  "bench_close_now": 6536.21,
+  "bench_ret_pct": -0.39,
+  "count": 20,
+  "with_data": 20,
+  "win": 10,
+  "loss": 10,
+  "flat": 0,
+  "no_data": 0,
+  "win_rate": 50.0,
+  "avg_excess_pct": -0.23
+ }
 }
